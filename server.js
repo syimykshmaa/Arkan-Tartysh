@@ -446,13 +446,8 @@ function clearTimers(roomId) {
 // ====================================
 // ЗАПУСК
 // ====================================
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
+
 server.listen(PORT, () => {
-  console.log(`
-🎮 =============================================
-   АРКАН ТАРТЫШ v3 — Сервер запущен!
-   http://localhost:${PORT}
-   BPM: ${BPM} | Perfect: ±${PERFECT_WINDOW}ms | Good: ±${GOOD_WINDOW}ms
-🎮 =============================================
-  `);
+  console.log(`Server running on port ${PORT}`);
 });
